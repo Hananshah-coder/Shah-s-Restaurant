@@ -1,0 +1,5 @@
+{
+  "name": "Hanan's Assistant - SHAH's RESTAURANT",
+  "description": "A polite, human-like AI assistant for SHAH's RESTAURANT that helps customers order via chat and voice, integrated with Airtable.",
+  "requestFramePermissions": ["microphone"]
+}
